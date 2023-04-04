@@ -4,6 +4,7 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
 * Background
 * Abstract
 * Introduction
+
 SSDLC:
 * Security requirements
   * Threat modeling (hive off to threat modeling material on OWASP)
