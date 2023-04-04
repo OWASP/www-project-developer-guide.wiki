@@ -1,10 +1,9 @@
-This is the proposed structure of the new Developer Guide:
+This is the proposed structure of the new Developer Guide (Chapter Headings/Outline -> Shruti) :
 
 * Audience
 * Background
 * Abstract
 * Introduction
-* Chapter Headings/Outline -> Shruti
 * SSDLC:
 * Security requirements
   * Threat modeling (hive off to threat modeling material on OWASP)
@@ -16,16 +15,25 @@ This is the proposed structure of the new Developer Guide:
       * Server
       * Password policy
     * Authorisation
-    * SAML
+      * Access control
+      * Session management
+      * JWT
+      * SAML
     * Input data validation
     * Output data encoding
+    * Data protection
+      * Cryptographic practices
+      * Communication security
+      * Database security
     * Connection with backend
     * Canonicalisation
     * Insecure direct object references
     * Unvalidated redirects
     * JSON
-    * JWT
-    * Avoid vulnerabilities by secure usage of DOM object / javascript functions 
+    * Usage of DOM and functions
+    * File management
+    * Memory management
+    * Error handling and logging
   * Secrets handling
     * Keys (generation, lifecycle management), secrets, API keys
   * Hashes 
