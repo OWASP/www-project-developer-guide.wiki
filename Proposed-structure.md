@@ -48,13 +48,13 @@ SSDLC:
 * Container security
   * Image security
   * Container scanning
-* Open source software security and licensing
+* Open source software
   * Static Code Analysis for licencing and dependencies
   * Third Party Software / Libraries (hive off to OWASP’s Dependency Tracker)
 * Secure environment
   * System hardening
   * File systems and downloads
-* Security testing / validation
+* Security testing and validation
   * Security test cases
   * SAST
   * DAST (hive off to OWASP ASVS and OWASP WSTG)
