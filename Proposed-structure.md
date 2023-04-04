@@ -45,7 +45,9 @@ SSDLC:
     * Logging
   * File management
   * Memory management
-* Image and container security
+* Container security
+  * Image security
+  * Container scanning
 * Open source software security and licensing
   * Static Code Analysis for licencing and dependencies
   * Third Party Software / Libraries (hive off to OWASP’s Dependency Tracker)
