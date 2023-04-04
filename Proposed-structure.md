@@ -45,7 +45,9 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
   * File management
   * Memory management
 * Image and container security
-* Open source software security and licensing	
+* Open source software security and licensing
+  * Static Code Analysis for licencing and dependencies
+  * Third Party Software / Libraries (hive off to OWASP’s Dependency Tracker)
 * Secure environment
   * System hardening
   * File systems and downloads
@@ -53,4 +55,3 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
   * Security test cases
   * SAST
   * DAST (hive off to OWASP ASVS and OWASP WSTG)
-  * SCA/TPS (hive off to OWASP’s Dependency Tracker)
