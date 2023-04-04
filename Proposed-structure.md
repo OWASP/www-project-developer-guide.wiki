@@ -50,7 +50,7 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
   * System hardening
   * File systems and downloads
 * Security testing / validation
-* Security test cases (perhaps link it out to any existing OWASP material)
+* Security test cases (hive off to OWASP ASVS and OWASP WSTG)
   * SAST
   * DAST
   * SCA (hive off to OWASP’s Dependency Tracker)
