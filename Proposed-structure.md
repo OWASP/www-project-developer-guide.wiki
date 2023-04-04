@@ -9,6 +9,7 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
   * Threat modeling (hive off to threat modeling material on OWASP)
   * Regulatory / statutory requirements
 * Secure design
+  * Content Security policy
   * Secure coding guidelines
     * Authentication
       * User
@@ -21,30 +22,28 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
       * SAML
     * Input data validation
     * Output data encoding
-    * Data protection
-      * Cryptographic practices
-      * Communication security
-      * Database security
     * Connection with backend
     * Canonicalisation
     * Insecure direct object references
     * Unvalidated redirects
     * JSON
     * Usage of DOM and functions
-    * File management
-    * Memory management
-    * Error handling and logging
-  * Secrets handling
+  * Cryptographic practices
+    * Data protection
+    * Communication security
+    * TLS certificate management
+    * Database security
+    * Hashes 
+    * File hashes, password hashes, salting
+    * Verification of hashes for integrity and signature	
+    * Secrets handling
     * Keys (generation, lifecycle management), secrets, API keys
-  * Hashes 
-    * File hashes, password hashes, salting, verification of hashes for integrity and signature
-  * Session management	
   * Application spoofing, domain squatting, typo squatting
-  * Fail secure
-  * Logging
   * Exception / error handling
-  * Content Security policy
-  * TLS certificate management
+    * Fail secure
+    * Logging
+  * File management
+  * Memory management
 * Image and container security
 * Open source software security and licensing	
 * Secure environment
