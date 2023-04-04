@@ -9,7 +9,6 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
   * Threat modeling (hive off to threat modeling material on OWASP)
   * Regulatory / statutory requirements
 * Secure design
-  * Content Security policy
   * Secure coding guidelines
     * Authentication
       * User
@@ -39,6 +38,7 @@ This is the proposed structure of the new Developer Guide (Chapter Headings/Outl
     * Secrets handling
     * Keys (generation, lifecycle management), secrets, API keys
   * Application spoofing, domain squatting, typo squatting
+  * Content Security policy
   * Exception / error handling
     * Fail secure
     * Logging
