@@ -38,7 +38,9 @@ SSDLC:
     * Verification of hashes for integrity and signature	
     * Secrets handling
     * Keys (generation, lifecycle management), secrets, API keys
-  * Application spoofing, domain squatting, typo squatting
+  * Application spoofing
+    * domain squatting
+    * typo squatting
   * Content Security policy
   * Exception / error handling
     * Fail secure
